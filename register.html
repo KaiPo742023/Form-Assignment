@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+</head>
+<body>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    form {
+        width: 450px;
+        padding: 20px;
+    }
+
+    label {
+        display: inline-block;
+        width: 120px;
+        text-align: right;
+        margin-bottom: 15px;
+    }
+
+    input, select, textarea {
+        margin-bottom: 15px;
+        padding: 5px;
+    }
+
+    .text {
+        width: 210px;
+    }
+
+    .email {
+        width: 310px;
+    }
+
+    .phone {
+        width: 75px;
+    }
+
+    .mobile {
+        width: 210px;
+    }
+
+    textarea {
+        width: 310px;
+        height: 85px;
+        vertical-align: middle;
+    }
+
+    .password {
+        width: 160px;
+    }
+
+    .buttons {
+        margin-left: 120px;
+    }
+
+    .buttons input {
+        padding: 5px 10px;
+    }
+</style>
+
+<h1>Register - Create Account</h1>
+
+<form>
+
+    <label><span style="color:red">*</span>Your Name</label>
+    <input type="text" class="text" required>
+    <br>
+
+    <label><span style="color:red">*</span>E-Mail ID</label>
+    <input type="email" class="email" required>
+    <br>
+
+    <label><span style="color:red">*</span>Alternate<br>E-Mail ID</label>
+    <input type="email" class="email" required>
+    <br>
+
+    <label></label>
+    <span>Country Code - City Code - Phone Number</span>
+    <br>
+
+    <label>Your Phone</label>
+    <input type="text" class="phone">
+    -
+    <input type="text" class="phone">
+    -
+    <input type="text" class="phone">
+    <br>
+
+    <label>Mobile Phone</label>
+    <input type="text" class="mobile">
+    <br>
+
+    <label><span style="color:red">*</span>Your Postal<br>Address</label>
+    <textarea required></textarea>
+    <br>
+
+    <label><span style="color:red">*</span>Country</label>
+    <select required>
+        <option value="">----------Select One----------</option>
+        <option>Myanmar</option>
+        <option>Thailand</option>
+        <option>Singapore</option>
+        <option>United States</option>
+        <option>United Kingdom</option>
+    </select>
+    <br>
+
+    <label><span style="color:red">*</span>Password</label>
+    <input type="password" class="password" required>
+    <br>
+
+    <label><span style="color:red">*</span>Re - Enter<br>Password</label>
+    <input type="password" class="password" required>
+    <br>
+
+    <div class="buttons">
+        <input type="checkbox" required>
+        I accept the <a href="#">Terms of Use</a>
+        <br><br>
+
+        <input type="submit" value="Continue >>">
+        &nbsp;&nbsp;
+        <input type="reset" value="Reset">
+    </div>
+
+</form>
+</body>
+</html>
